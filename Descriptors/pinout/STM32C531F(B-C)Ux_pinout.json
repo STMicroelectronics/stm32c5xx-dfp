@@ -47,7 +47,7 @@
       "index": 1,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -194,7 +194,7 @@
       "index": 0,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -207,7 +207,7 @@
       "index": 1,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -220,7 +220,7 @@
       "index": 15,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -325,8 +325,8 @@
   },
   "io_structure_type_description": {
     "RST": "Bidirectional reset pin with embedded weak pull-up resistor",
-    "FT": "5V tolerant I/O",
-    "TT": "3.6V tolerant I/O"
+    "TT": "3.6V tolerant I/O",
+    "FT": "5V tolerant I/O"
   },
   "io_structure_options_description": {
     "a": "I/O with analog switch function supplied by VDDA",
@@ -1323,14 +1323,6 @@
       "name": "OPAMP1_VOUT",
       "instance": "OPAMP1",
       "die_pad": "PA6",
-      "function": {
-        "type": "analog"
-      }
-    },
-    {
-      "name": "PWR_PVD_IN",
-      "instance": "PWR",
-      "die_pad": "PB15",
       "function": {
         "type": "analog"
       }
@@ -2370,5 +2362,5 @@
       "position": "10"
     }
   ],
-  "version": "3.0.0"
+  "version": "4.0.0"
 }

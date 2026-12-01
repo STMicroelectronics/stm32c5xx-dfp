@@ -329,8 +329,8 @@
         "DSP": 1,
         "ETM": 1,
         "FPU": 1,
-        "IRQDIS": "480'h000000000000000000000000000Char(10)000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-        "IRQLATENCY": "480'h000000000000000000000000000Char(10)000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "IRQDIS": "480'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "IRQLATENCY": "480'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
         "IRQLVL": 4,
         "ITM": 1,
         "JEPCONT": "4'h0",
@@ -347,8 +347,9 @@
         "SECEXT": 0,
         "TARGETID": "32'h144E0041",
         "WIC": 0,
-        "WICLINES": "NUMIRQ+3"
+        "WICLINES": 85
       },
+      "id": "CM33",
       "interconnect": [],
       "name": "CM33",
       "peripheralType": "cortex",
@@ -470,6 +471,7 @@
       "features": {
         "is_master": true
       },
+      "id": "ADC12_ADC1",
       "interconnect": [
         {
           "direction": "input",
@@ -731,6 +733,7 @@
         "five_accu_gen": 0,
         "opbits_gen": 3
       },
+      "id": "ADC12",
       "interconnect": [
         {
           "direction": "input",
@@ -1280,6 +1283,7 @@
       "digitalName": "c7amba_aditf6",
       "entityType": "peripheralBlock",
       "features": {},
+      "id": "ADC12_ADC2",
       "interconnect": [
         {
           "direction": "input",
@@ -1543,16 +1547,17 @@
       "digitalName": "c7amba_aiec",
       "entityType": "peripheral",
       "features": {
-        "cpu_rxev_en": "\"0001\"",
+        "cpu_rxev_en": "4'h1",
         "nb_ioports": 7,
         "nb_of_cpu": 0,
         "nb_of_events": 35,
-        "priv_cfg": "35 downto 0=>'1', 'others=>'0;",
-        "rxev_cfg": "35 downto 0=>'1', 'others=>'0;",
+        "priv_cfg": "35 downto 0=>'1', others=>'0'",
+        "rxev_cfg": "35 downto 0=>'1', others=>'0'",
         "sf": 2,
-        "trig_cfg": "34=>'1', 16 downto 0=>'1', 'others=>'0;",
-        "tz_cfg": "others=>'0';"
+        "trig_cfg": "34=>'1', 16 downto 0=>'1', others=>'0'",
+        "tz_cfg": "others=>'0'"
       },
+      "id": "EXTI",
       "interconnect": [
         {
           "direction": "input",
@@ -2014,6 +2019,7 @@
       "features": {
         "OR_CFG": 0
       },
+      "id": "COMP1",
       "interconnect": [
         {
           "direction": "input",
@@ -2255,7 +2261,7 @@
         {
           "direction": "output",
           "id": "COMP1_OUT__output_trigger",
-          "instance": "TIM5",
+          "instance": "TIM1",
           "ip_signal": "COMP1_OUT",
           "source": "LPTIM1_ETR6",
           "source_destination": [
@@ -2354,6 +2360,7 @@
         "g_func": 1,
         "g_iter": 4
       },
+      "id": "CORDIC",
       "interconnect": [
         {
           "direction": "undefined",
@@ -2406,8 +2413,9 @@
       "entityType": "peripheral",
       "features": {
         "trim_bus_width": 7,
-        "trim_def_value": 48
+        "trim_def_value": "8'h30"
       },
+      "id": "CRS",
       "interconnect": [
         {
           "direction": "input",
@@ -2515,6 +2523,7 @@
         "saw": 0,
         "triangle": 1
       },
+      "id": "DAC1",
       "interconnect": [
         {
           "direction": "input",
@@ -2673,6 +2682,7 @@
       "digitalName": "c7amba_dacif",
       "entityType": "peripheralBlock",
       "features": {},
+      "id": "DAC1_DAC1_CH1",
       "interconnect": [
         {
           "direction": "output",
@@ -2742,10 +2752,10 @@
       "digitalName": "c7amba_dma3",
       "entityType": "peripheral",
       "features": {
-        "g_addressing": "16#00000000#",
+        "g_addressing": "16'h0000",
         "g_cache_attr": 0,
         "g_cid_width": 1,
-        "g_linked_list": "16#00005555#",
+        "g_linked_list": "16'h5555",
         "g_m_data_width_enc": 0,
         "g_master_ports": 1,
         "g_max_cid": 0,
@@ -2754,11 +2764,12 @@
         "g_nonsec_optionreg": 0,
         "g_num_channels": 8,
         "g_num_resync_ffs": 2,
-        "g_per_ctrl": "16#00004001#",
+        "g_per_ctrl": "16'h4001",
         "g_privilege": 1,
         "g_sec_optionreg": 0,
         "g_trustzone": 0
       },
+      "id": "LPDMA1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -2865,10 +2876,10 @@
       "digitalName": "c7amba_dma3",
       "entityType": "peripheral",
       "features": {
-        "g_addressing": "16#00000000#",
+        "g_addressing": "16'h0000",
         "g_cache_attr": 0,
         "g_cid_width": 1,
-        "g_linked_list": "16#00000055#",
+        "g_linked_list": "16'h0055",
         "g_m_data_width_enc": 0,
         "g_master_ports": 1,
         "g_max_cid": 0,
@@ -2877,11 +2888,12 @@
         "g_nonsec_optionreg": 0,
         "g_num_channels": 4,
         "g_num_resync_ffs": 2,
-        "g_per_ctrl": "16#00000041#",
+        "g_per_ctrl": "16'h0041",
         "g_privilege": 1,
         "g_sec_optionreg": 0,
         "g_trustzone": 0
       },
+      "id": "LPDMA2",
       "interconnect": [
         {
           "direction": "undefined",
@@ -2951,6 +2963,7 @@
         "num_can": 1,
         "num_option_reg": 0
       },
+      "id": "FDCAN",
       "interconnect": [
         {
           "direction": "input",
@@ -3138,6 +3151,7 @@
       "digitalName": "c7amba_fdcan2",
       "entityType": "peripheralBlock",
       "features": {},
+      "id": "FDCAN_FDCAN1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -3201,6 +3215,7 @@
       "features": {
         "ram_size": 1
       },
+      "id": "FDCAN_FDCANRAM",
       "interconnect": [],
       "name": "FDCANRAM",
       "parent": "peripheral.FDCAN",
@@ -4016,6 +4031,7 @@
         "programming_delay_min": 0,
         "programming_mode_enable": true
       },
+      "id": "FLASH",
       "interconnect": [
         {
           "direction": "undefined",
@@ -4046,6 +4062,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 3,
         "cnt_dir": 2,
         "cnt_width": 16,
@@ -4054,9 +4071,11 @@
         "nb_of_cc": 7,
         "nb_of_dt": 4,
         "nb_of_sm": 1,
+        "ocref_clr_sel": true,
         "optionreg_out": 0,
         "rcr_impl": 2
       },
+      "id": "TIM1",
       "interconnect": [
         {
           "direction": "input",
@@ -4499,6 +4518,7 @@
         {
           "direction": "output",
           "id": "OC1__output_trigger",
+          "instance": "ADC1",
           "ip_signal": "OC1",
           "source": "ADC1_EXT1_A",
           "source_destination": [
@@ -4535,7 +4555,6 @@
         {
           "direction": "output",
           "id": "OC4__output_trigger",
-          "instance": "ADC1",
           "ip_signal": "OC4",
           "source": "ADC1_JEXT1_A",
           "source_destination": [
@@ -4559,7 +4578,7 @@
         {
           "direction": "output",
           "id": "TGO2_ADC_A__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO2_ADC_A",
           "source": "ADC1_EXT5_A",
           "source_destination": [
@@ -4630,7 +4649,7 @@
         {
           "direction": "output",
           "id": "TGO_CKTIM__output_trigger",
-          "instance": "DAC1",
+          "instance": "TIM12",
           "ip_signal": "TGO_CKTIM",
           "source": "DAC1_TRIG_ASYNC[1]",
           "source_destination": [
@@ -5049,21 +5068,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -5409,21 +5444,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -5769,21 +5820,37 @@
             "input": true,
             "input_signals": [
               "ti3_in0",
+              "TI3_0",
               "ti3_in1",
+              "TI3_1",
               "ti3_in2",
+              "TI3_2",
               "ti3_in3",
+              "TI3_3",
               "ti3_in4",
+              "TI3_4",
               "ti3_in5",
+              "TI3_5",
               "ti3_in6",
+              "TI3_6",
               "ti3_in7",
+              "TI3_7",
               "ti3_in8",
+              "TI3_8",
               "ti3_in9",
+              "TI3_9",
               "ti3_in10",
+              "TI3_10",
               "ti3_in11",
+              "TI3_11",
               "ti3_in12",
+              "TI3_12",
               "ti3_in13",
+              "TI3_13",
               "ti3_in14",
-              "ti3_in15"
+              "TI3_14",
+              "ti3_in15",
+              "TI3_15"
             ],
             "output": true,
             "output_signals": [
@@ -6129,21 +6196,37 @@
             "input": true,
             "input_signals": [
               "ti4_in0",
+              "TI4_0",
               "ti4_in1",
+              "TI4_1",
               "ti4_in2",
+              "TI4_2",
               "ti4_in3",
+              "TI4_3",
               "ti4_in4",
+              "TI4_4",
               "ti4_in5",
+              "TI4_5",
               "ti4_in6",
+              "TI4_6",
               "ti4_in7",
+              "TI4_7",
               "ti4_in8",
+              "TI4_8",
               "ti4_in9",
+              "TI4_9",
               "ti4_in10",
+              "TI4_10",
               "ti4_in11",
+              "TI4_11",
               "ti4_in12",
+              "TI4_12",
               "ti4_in13",
+              "TI4_13",
               "ti4_in14",
-              "ti4_in15"
+              "TI4_14",
+              "ti4_in15",
+              "TI4_15"
             ],
             "output": true,
             "output_signals": [
@@ -6459,6 +6542,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 0,
         "cnt_dir": 1,
         "cnt_width": 16,
@@ -6467,9 +6551,11 @@
         "nb_of_cc": 2,
         "nb_of_dt": 0,
         "nb_of_sm": 1,
+        "ocref_clr_sel": false,
         "optionreg_out": 0,
         "rcr_impl": 0
       },
+      "id": "TIM12",
       "interconnect": [
         {
           "direction": "input",
@@ -6686,7 +6772,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_A__output_trigger",
-          "instance": "ADC2",
+          "instance": "ADC1",
           "ip_signal": "TGO_ADC_A",
           "source": "ADC1_JEXT18_A",
           "source_destination": [
@@ -6710,7 +6796,7 @@
         {
           "direction": "output",
           "id": "TGO_CKTIM__output_trigger",
-          "instance": "TIM2",
+          "instance": "DAC1",
           "ip_signal": "TGO_CKTIM",
           "source": "DAC1_TRIG_ASYNC[9]",
           "source_destination": [
@@ -6812,21 +6898,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -6897,21 +6999,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -6939,6 +7057,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 2,
         "cnt_dir": 2,
         "cnt_width": 16,
@@ -6947,9 +7066,11 @@
         "nb_of_cc": 2,
         "nb_of_dt": 1,
         "nb_of_sm": 1,
+        "ocref_clr_sel": false,
         "optionreg_out": 0,
         "rcr_impl": 1
       },
+      "id": "TIM15",
       "interconnect": [
         {
           "direction": "input",
@@ -7262,7 +7383,6 @@
         {
           "direction": "output",
           "id": "OC2__output_trigger",
-          "instance": "COMP1",
           "ip_signal": "OC2",
           "source": "AFO",
           "source_destination": [
@@ -7274,7 +7394,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_A__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_A",
           "source": "ADC1_EXT15_A",
           "source_destination": [
@@ -7302,7 +7422,7 @@
         {
           "direction": "output",
           "id": "TGO_CKTIM__output_trigger",
-          "instance": "TIM8",
+          "instance": "DAC1",
           "ip_signal": "TGO_CKTIM",
           "source": "DAC1_TRIG_ASYNC[10]",
           "source_destination": [
@@ -7452,21 +7572,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -7579,21 +7715,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -7621,6 +7773,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": false,
         "bk_impl": 2,
         "cnt_dir": 2,
         "cnt_width": 16,
@@ -7629,9 +7782,11 @@
         "nb_of_cc": 1,
         "nb_of_dt": 1,
         "nb_of_sm": 0,
+        "ocref_clr_sel": false,
         "optionreg_out": 0,
         "rcr_impl": 1
       },
+      "id": "TIM16",
       "interconnect": [
         {
           "direction": "input",
@@ -7839,6 +7994,7 @@
         {
           "direction": "output",
           "id": "OC1__output_trigger",
+          "instance": "TIM15",
           "ip_signal": "OC1",
           "source": "AFO",
           "source_destination": [
@@ -7878,21 +8034,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -7922,6 +8094,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": false,
         "bk_impl": 2,
         "cnt_dir": 2,
         "cnt_width": 16,
@@ -7930,9 +8103,11 @@
         "nb_of_cc": 1,
         "nb_of_dt": 1,
         "nb_of_sm": 0,
+        "ocref_clr_sel": false,
         "optionreg_out": 2,
         "rcr_impl": 1
       },
+      "id": "TIM17",
       "interconnect": [
         {
           "direction": "input",
@@ -8168,21 +8343,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -8212,6 +8403,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 0,
         "cnt_dir": 2,
         "cnt_width": 32,
@@ -8220,9 +8412,11 @@
         "nb_of_cc": 4,
         "nb_of_dt": 0,
         "nb_of_sm": 1,
+        "ocref_clr_sel": true,
         "optionreg_out": 0,
         "rcr_impl": 0
       },
+      "id": "TIM2",
       "interconnect": [
         {
           "direction": "input",
@@ -8737,7 +8931,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_S__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_S",
           "source": "ADC1_EXT7_S",
           "source_destination": [
@@ -8913,21 +9107,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -9038,21 +9248,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -9243,21 +9469,37 @@
             "input": true,
             "input_signals": [
               "ti3_in0",
+              "TI3_0",
               "ti3_in1",
+              "TI3_1",
               "ti3_in2",
+              "TI3_2",
               "ti3_in3",
+              "TI3_3",
               "ti3_in4",
+              "TI3_4",
               "ti3_in5",
+              "TI3_5",
               "ti3_in6",
+              "TI3_6",
               "ti3_in7",
+              "TI3_7",
               "ti3_in8",
+              "TI3_8",
               "ti3_in9",
+              "TI3_9",
               "ti3_in10",
+              "TI3_10",
               "ti3_in11",
+              "TI3_11",
               "ti3_in12",
+              "TI3_12",
               "ti3_in13",
+              "TI3_13",
               "ti3_in14",
-              "ti3_in15"
+              "TI3_14",
+              "ti3_in15",
+              "TI3_15"
             ],
             "output": true,
             "output_signals": [
@@ -9368,21 +9610,37 @@
             "input": true,
             "input_signals": [
               "ti4_in0",
+              "TI4_0",
               "ti4_in1",
+              "TI4_1",
               "ti4_in2",
+              "TI4_2",
               "ti4_in3",
+              "TI4_3",
               "ti4_in4",
+              "TI4_4",
               "ti4_in5",
+              "TI4_5",
               "ti4_in6",
+              "TI4_6",
               "ti4_in7",
+              "TI4_7",
               "ti4_in8",
+              "TI4_8",
               "ti4_in9",
+              "TI4_9",
               "ti4_in10",
+              "TI4_10",
               "ti4_in11",
+              "TI4_11",
               "ti4_in12",
+              "TI4_12",
               "ti4_in13",
+              "TI4_13",
               "ti4_in14",
-              "ti4_in15"
+              "TI4_14",
+              "ti4_in15",
+              "TI4_15"
             ],
             "output": true,
             "output_signals": [
@@ -9410,6 +9668,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 0,
         "cnt_dir": 2,
         "cnt_width": 32,
@@ -9418,9 +9677,11 @@
         "nb_of_cc": 4,
         "nb_of_dt": 0,
         "nb_of_sm": 1,
+        "ocref_clr_sel": true,
         "optionreg_out": 0,
         "rcr_impl": 0
       },
+      "id": "TIM5",
       "interconnect": [
         {
           "direction": "input",
@@ -9700,7 +9961,6 @@
         {
           "direction": "output",
           "id": "OC1__output_trigger",
-          "instance": "ADC1",
           "ip_signal": "OC1",
           "source": "ADC1_JEXT10_A",
           "source_destination": [
@@ -9726,6 +9986,7 @@
         {
           "direction": "output",
           "id": "OC3__output_trigger",
+          "instance": "ADC1",
           "ip_signal": "OC3",
           "source": "ADC1_JEXT12_A",
           "source_destination": [
@@ -9752,7 +10013,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_A__output_trigger",
-          "instance": "ADC2",
+          "instance": "ADC1",
           "ip_signal": "TGO_ADC_A",
           "source": "ADC1_EXT11_A",
           "source_destination": [
@@ -9766,7 +10027,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_S__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_S",
           "source": "ADC1_EXT11_S",
           "source_destination": [
@@ -9780,7 +10041,7 @@
         {
           "direction": "output",
           "id": "TGO_CKTIM__output_trigger",
-          "instance": "DAC1",
+          "instance": "TIM8",
           "ip_signal": "TGO_CKTIM",
           "source": "DAC1_TRIG_ASYNC[5]",
           "source_destination": [
@@ -9942,21 +10203,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -10067,21 +10344,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -10272,21 +10565,37 @@
             "input": true,
             "input_signals": [
               "ti3_in0",
+              "TI3_0",
               "ti3_in1",
+              "TI3_1",
               "ti3_in2",
+              "TI3_2",
               "ti3_in3",
+              "TI3_3",
               "ti3_in4",
+              "TI3_4",
               "ti3_in5",
+              "TI3_5",
               "ti3_in6",
+              "TI3_6",
               "ti3_in7",
+              "TI3_7",
               "ti3_in8",
+              "TI3_8",
               "ti3_in9",
+              "TI3_9",
               "ti3_in10",
+              "TI3_10",
               "ti3_in11",
+              "TI3_11",
               "ti3_in12",
+              "TI3_12",
               "ti3_in13",
+              "TI3_13",
               "ti3_in14",
-              "ti3_in15"
+              "TI3_14",
+              "ti3_in15",
+              "TI3_15"
             ],
             "output": true,
             "output_signals": [
@@ -10397,21 +10706,37 @@
             "input": true,
             "input_signals": [
               "ti4_in0",
+              "TI4_0",
               "ti4_in1",
+              "TI4_1",
               "ti4_in2",
+              "TI4_2",
               "ti4_in3",
+              "TI4_3",
               "ti4_in4",
+              "TI4_4",
               "ti4_in5",
+              "TI4_5",
               "ti4_in6",
+              "TI4_6",
               "ti4_in7",
+              "TI4_7",
               "ti4_in8",
+              "TI4_8",
               "ti4_in9",
+              "TI4_9",
               "ti4_in10",
+              "TI4_10",
               "ti4_in11",
+              "TI4_11",
               "ti4_in12",
+              "TI4_12",
               "ti4_in13",
+              "TI4_13",
               "ti4_in14",
-              "ti4_in15"
+              "TI4_14",
+              "ti4_in15",
+              "TI4_15"
             ],
             "output": true,
             "output_signals": [
@@ -10439,6 +10764,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 0,
         "cnt_dir": 1,
         "cnt_width": 16,
@@ -10447,9 +10773,11 @@
         "nb_of_cc": 0,
         "nb_of_dt": 0,
         "nb_of_sm": 1,
+        "ocref_clr_sel": false,
         "optionreg_out": 0,
         "rcr_impl": 0
       },
+      "id": "TIM6",
       "interconnect": [
         {
           "direction": "undefined",
@@ -10476,7 +10804,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_A__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_A",
           "source": "ADC1_EXT12_A",
           "source_destination": [
@@ -10488,7 +10816,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_S__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_S",
           "source": "ADC1_EXT12_S",
           "source_destination": [
@@ -10527,6 +10855,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 0,
         "cnt_dir": 1,
         "cnt_width": 16,
@@ -10535,9 +10864,11 @@
         "nb_of_cc": 0,
         "nb_of_dt": 0,
         "nb_of_sm": 1,
+        "ocref_clr_sel": false,
         "optionreg_out": 0,
         "rcr_impl": 0
       },
+      "id": "TIM7",
       "interconnect": [
         {
           "direction": "undefined",
@@ -10564,7 +10895,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_A__output_trigger",
-          "instance": "ADC2",
+          "instance": "ADC1",
           "ip_signal": "TGO_ADC_A",
           "source": "ADC1_JEXT14_A",
           "source_destination": [
@@ -10576,7 +10907,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_S__output_trigger",
-          "instance": "ADC2",
+          "instance": "ADC1",
           "ip_signal": "TGO_ADC_S",
           "source": "ADC1_JEXT14_S",
           "source_destination": [
@@ -10615,6 +10946,7 @@
       "digitalName": "c7amba_gptimer2",
       "entityType": "peripheral",
       "features": {
+        "adc_sync": true,
         "bk_impl": 3,
         "cnt_dir": 2,
         "cnt_width": 16,
@@ -10623,9 +10955,11 @@
         "nb_of_cc": 7,
         "nb_of_dt": 4,
         "nb_of_sm": 1,
+        "ocref_clr_sel": true,
         "optionreg_out": 0,
         "rcr_impl": 2
       },
+      "id": "TIM8",
       "interconnect": [
         {
           "direction": "input",
@@ -11098,6 +11432,7 @@
         {
           "direction": "output",
           "id": "OC4__output_trigger",
+          "instance": "ADC1",
           "ip_signal": "OC4",
           "source": "ADC1_JEXT15_A",
           "source_destination": [
@@ -11121,7 +11456,7 @@
         {
           "direction": "output",
           "id": "TGO2_ADC_A__output_trigger",
-          "instance": "ADC2",
+          "instance": "ADC1",
           "ip_signal": "TGO2_ADC_A",
           "source": "ADC1_EXT14_A",
           "source_destination": [
@@ -11178,7 +11513,7 @@
         {
           "direction": "output",
           "id": "TGO_ADC_S__output_trigger",
-          "instance": "ADC1",
+          "instance": "ADC2",
           "ip_signal": "TGO_ADC_S",
           "source": "ADC1_EXT13_S",
           "source_destination": [
@@ -11192,7 +11527,7 @@
         {
           "direction": "output",
           "id": "TGO_CKTIM__output_trigger",
-          "instance": "TIM1",
+          "instance": "DAC1",
           "ip_signal": "TGO_CKTIM",
           "source": "DAC1_TRIG_ASYNC[8]",
           "source_destination": [
@@ -11611,21 +11946,37 @@
             "input": true,
             "input_signals": [
               "ti1_in0",
+              "TI1_0",
               "ti1_in1",
+              "TI1_1",
               "ti1_in2",
+              "TI1_2",
               "ti1_in3",
+              "TI1_3",
               "ti1_in4",
+              "TI1_4",
               "ti1_in5",
+              "TI1_5",
               "ti1_in6",
+              "TI1_6",
               "ti1_in7",
+              "TI1_7",
               "ti1_in8",
+              "TI1_8",
               "ti1_in9",
+              "TI1_9",
               "ti1_in10",
+              "TI1_10",
               "ti1_in11",
+              "TI1_11",
               "ti1_in12",
+              "TI1_12",
               "ti1_in13",
+              "TI1_13",
               "ti1_in14",
-              "ti1_in15"
+              "TI1_14",
+              "ti1_in15",
+              "TI1_15"
             ],
             "output": true,
             "output_signals": [
@@ -11971,21 +12322,37 @@
             "input": true,
             "input_signals": [
               "ti2_in0",
+              "TI2_0",
               "ti2_in1",
+              "TI2_1",
               "ti2_in2",
+              "TI2_2",
               "ti2_in3",
+              "TI2_3",
               "ti2_in4",
+              "TI2_4",
               "ti2_in5",
+              "TI2_5",
               "ti2_in6",
+              "TI2_6",
               "ti2_in7",
+              "TI2_7",
               "ti2_in8",
+              "TI2_8",
               "ti2_in9",
+              "TI2_9",
               "ti2_in10",
+              "TI2_10",
               "ti2_in11",
+              "TI2_11",
               "ti2_in12",
+              "TI2_12",
               "ti2_in13",
+              "TI2_13",
               "ti2_in14",
-              "ti2_in15"
+              "TI2_14",
+              "ti2_in15",
+              "TI2_15"
             ],
             "output": true,
             "output_signals": [
@@ -12331,21 +12698,37 @@
             "input": true,
             "input_signals": [
               "ti3_in0",
+              "TI3_0",
               "ti3_in1",
+              "TI3_1",
               "ti3_in2",
+              "TI3_2",
               "ti3_in3",
+              "TI3_3",
               "ti3_in4",
+              "TI3_4",
               "ti3_in5",
+              "TI3_5",
               "ti3_in6",
+              "TI3_6",
               "ti3_in7",
+              "TI3_7",
               "ti3_in8",
+              "TI3_8",
               "ti3_in9",
+              "TI3_9",
               "ti3_in10",
+              "TI3_10",
               "ti3_in11",
+              "TI3_11",
               "ti3_in12",
+              "TI3_12",
               "ti3_in13",
+              "TI3_13",
               "ti3_in14",
-              "ti3_in15"
+              "TI3_14",
+              "ti3_in15",
+              "TI3_15"
             ],
             "output": true,
             "output_signals": [
@@ -12691,21 +13074,37 @@
             "input": true,
             "input_signals": [
               "ti4_in0",
+              "TI4_0",
               "ti4_in1",
+              "TI4_1",
               "ti4_in2",
+              "TI4_2",
               "ti4_in3",
+              "TI4_3",
               "ti4_in4",
+              "TI4_4",
               "ti4_in5",
+              "TI4_5",
               "ti4_in6",
+              "TI4_6",
               "ti4_in7",
+              "TI4_7",
               "ti4_in8",
+              "TI4_8",
               "ti4_in9",
+              "TI4_9",
               "ti4_in10",
+              "TI4_10",
               "ti4_in11",
+              "TI4_11",
               "ti4_in12",
+              "TI4_12",
               "ti4_in13",
+              "TI4_13",
               "ti4_in14",
-              "ti4_in15"
+              "TI4_14",
+              "ti4_in15",
+              "TI4_15"
             ],
             "output": true,
             "output_signals": [
@@ -13026,6 +13425,7 @@
         "g_sha3": 0,
         "g_sha512": 0
       },
+      "id": "HASH",
       "interconnect": [
         {
           "direction": "undefined",
@@ -13071,6 +13471,7 @@
         "smbus": 1,
         "wkp": 1
       },
+      "id": "I2C1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -13217,6 +13618,7 @@
         "smbus": 1,
         "wkp": 1
       },
+      "id": "I2C2",
       "interconnect": [
         {
           "direction": "undefined",
@@ -13364,6 +13766,7 @@
         "SSIZE": 2,
         "TSIZE": 2
       },
+      "id": "I3C1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -13509,6 +13912,7 @@
         "Way": 2,
         "Width": 16
       },
+      "id": "ICACHE",
       "interconnect": [
         {
           "direction": "undefined",
@@ -13540,6 +13944,7 @@
       "features": {
         "full_poly": 1
       },
+      "id": "CRC",
       "interconnect": [],
       "name": "CRC",
       "peripheralType": "crc",
@@ -13574,6 +13979,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOA",
       "interconnect": [],
       "name": "GPIOA",
       "peripheralType": "gpio",
@@ -13614,6 +14020,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOB",
       "interconnect": [],
       "name": "GPIOB",
       "peripheralType": "gpio",
@@ -13654,6 +14061,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOC",
       "interconnect": [],
       "name": "GPIOC",
       "peripheralType": "gpio",
@@ -13694,6 +14102,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOD",
       "interconnect": [],
       "name": "GPIOD",
       "peripheralType": "gpio",
@@ -13734,6 +14143,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOE",
       "interconnect": [],
       "name": "GPIOE",
       "peripheralType": "gpio",
@@ -13774,6 +14184,7 @@
         "SEC_CFG": 0,
         "SPEED_CFG": 2
       },
+      "id": "GPIOH",
       "interconnect": [],
       "name": "GPIOH",
       "peripheralType": "gpio",
@@ -13794,6 +14205,7 @@
           "mode": "slave"
         }
       ],
+      "configurationName": "config7",
       "digitalName": "c7amba_lptimer1",
       "entityType": "peripheral",
       "features": {
@@ -13805,6 +14217,7 @@
         "nb_trig": 8,
         "optionreg_out": 0
       },
+      "id": "LPTIM1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -14055,6 +14468,7 @@
           "direction": "output",
           "id": "CH1__output_trigger",
           "ip_signal": "CH1",
+          "resource_id": "CH1",
           "source": "ADC1&2_EXT18",
           "source_destination": [
             "ADC1&2_EXT18",
@@ -14069,6 +14483,7 @@
           "direction": "output",
           "id": "CH2__output_trigger",
           "ip_signal": "CH2",
+          "resource_id": "CH2",
           "source": "AFO",
           "source_destination": [
             "AFO"
@@ -14100,6 +14515,76 @@
           "id": "IN2",
           "name": "LPTIM1_IN2"
         }
+      ],
+      "resources": [
+        {
+          "features": {
+            "input": true,
+            "input_signals": [
+              "IN1",
+              "in1_mux1",
+              "in1_mux2",
+              "in1_mux3"
+            ],
+            "output": false,
+            "output_signals": []
+          },
+          "id": "IN1",
+          "name": "IN1",
+          "resourceType": "lptimer_input"
+        },
+        {
+          "features": {
+            "input": true,
+            "input_signals": [
+              "IN2",
+              "in2_mux1",
+              "in2_mux2",
+              "in2_mux3"
+            ],
+            "output": false,
+            "output_signals": []
+          },
+          "id": "IN2",
+          "name": "IN2",
+          "resourceType": "lptimer_input"
+        },
+        {
+          "features": {
+            "input": true,
+            "input_signals": [
+              "CH1",
+              "ic1_mux1",
+              "ic1_mux2",
+              "ic1_mux3"
+            ],
+            "output": true,
+            "output_signals": [
+              "CH1"
+            ]
+          },
+          "id": "CH1",
+          "name": "CH1",
+          "resourceType": "timer_channel"
+        },
+        {
+          "features": {
+            "input": true,
+            "input_signals": [
+              "CH2",
+              "ic2_mux1",
+              "ic2_mux2",
+              "ic2_mux3"
+            ],
+            "output": true,
+            "output_signals": [
+              "CH2"
+            ]
+          },
+          "id": "CH2",
+          "name": "CH2",
+          "resourceType": "timer_channel"
+        }
       ]
     },
     {
@@ -14111,41 +14596,21 @@
           "mode": "slave"
         }
       ],
-      "digitalName": "c7amba_ramcfg",
-      "entityType": "peripheral",
-      "features": {
-        "ecc_feature": 0,
-        "num_ecc_wrapper": 0,
-        "offsetaddr": 0,
-        "wrprot": 0
-      },
-      "interconnect": [],
-      "name": "RAMCFG_SRAM1",
-      "peripheralType": "ram",
-      "peripheralVersionNum": 1.0
-    },
-    {
-      "busMapping": [
-        {
-          "connections": [
-            "AHB1"
-          ],
-          "mode": "slave"
-        }
+      "children": [
+        "peripheralBlock.RAMCFG_SRAM1",
+        "peripheralBlock.RAMCFG_SRAM2"
       ],
       "digitalName": "c7amba_ramcfg",
       "entityType": "peripheral",
       "features": {
-        "ecc_feature": 1,
-        "num_ecc_wrapper": 1,
-        "offsetaddr": 1,
-        "wrprot": 1
+        "num_wrapper": 1
       },
+      "id": "RAMCFG",
       "interconnect": [
         {
           "direction": "undefined",
           "id": "ramecc_it",
-          "instance": "RAMCFG_SRAM2",
+          "instance": "RAMCFG",
           "ip_signal": "GLOBAL",
           "source": "RAMCFG",
           "source_destination": [
@@ -14156,7 +14621,7 @@
         {
           "direction": "undefined",
           "id": "ramecc_dblerr_nmi",
-          "instance": "RAMCFG_SRAM2",
+          "instance": "RAMCFG",
           "ip_signal": "RAMECC_DBLERR_NMI",
           "source": "NMI",
           "source_destination": [
@@ -14165,9 +14630,80 @@
           "type": "interrupt"
         }
       ],
-      "name": "RAMCFG_SRAM2",
+      "name": "RAMCFG",
       "peripheralType": "ram",
       "peripheralVersionNum": 1.0
+    },
+    {
+      "busMapping": [],
+      "digitalName": "c7amba_ramcfg",
+      "entityType": "peripheralBlock",
+      "features": {
+        "ecc_feature": 0,
+        "offsetaddr": 0,
+        "wrprot": 0
+      },
+      "id": "RAMCFG_RAMCFG_SRAM1",
+      "interconnect": [
+        {
+          "direction": "input",
+          "id": "opt_ecc_en",
+          "ip_signal": "opt_ecc_en",
+          "source": "0",
+          "source_destination": [
+            "0"
+          ],
+          "type": "input interconnect"
+        }
+      ],
+      "name": "RAMCFG_SRAM1",
+      "parent": "peripheral.RAMCFG",
+      "peripheralType": "ram",
+      "peripheralVersionNum": 1.0,
+      "resources": [
+        {
+          "features": {},
+          "id": "SRAM1",
+          "name": "SRAM1",
+          "resourceType": "assigned_resource"
+        }
+      ]
+    },
+    {
+      "busMapping": [],
+      "digitalName": "c7amba_ramcfg",
+      "entityType": "peripheralBlock",
+      "features": {
+        "ecc_feature": 1,
+        "offsetaddr": 1,
+        "wrprot": 1
+      },
+      "id": "RAMCFG_RAMCFG_SRAM2",
+      "interconnect": [
+        {
+          "direction": "input",
+          "id": "opt_ecc_en",
+          "instance": "SRAM2",
+          "ip_signal": "opt_ecc_en",
+          "source": "SRAM2_ECC",
+          "source_destination": [
+            "SRAM2_ECC"
+          ],
+          "type": "input interconnect"
+        }
+      ],
+      "name": "RAMCFG_SRAM2",
+      "parent": "peripheral.RAMCFG",
+      "peripheralType": "ram",
+      "peripheralVersionNum": 1.0,
+      "resources": [
+        {
+          "features": {},
+          "id": "SRAM2",
+          "name": "SRAM2",
+          "resourceType": "assigned_resource"
+        }
+      ]
     },
     {
       "busMapping": [
@@ -14184,6 +14720,7 @@
         "no_conditioning": 0,
         "triple_oscillator_nb": 3
       },
+      "id": "RNG",
       "interconnect": [
         {
           "direction": "undefined",
@@ -14241,6 +14778,7 @@
           ]
         }
       },
+      "id": "RTC_TAMP_RTC",
       "interconnect": [
         {
           "direction": "input",
@@ -14389,7 +14927,7 @@
         "binary": 1,
         "extra_apb_wait_states": 4,
         "full_scan_coverage": 0,
-        "g_wdg_for_potential_tamp": "h0400",
+        "g_wdg_for_potential_tamp": "16'h0400",
         "num_device_secrets": 0,
         "num_resync_flops": 2,
         "rif_enabled": 0,
@@ -14417,6 +14955,7 @@
         "trust_zone": 0,
         "wakeup": 1
       },
+      "id": "RTC_TAMP",
       "interconnect": [],
       "name": "RTC_TAMP",
       "peripheralType": "rtc_tamp",
@@ -14427,6 +14966,7 @@
       "digitalName": "c7amba_rtc3",
       "entityType": "peripheralBlock",
       "features": {},
+      "id": "RTC_TAMP_TAMP",
       "interconnect": [
         {
           "direction": "input",
@@ -14460,6 +15000,17 @@
             "rtc_calovf"
           ],
           "type": "internal input trigger"
+        },
+        {
+          "direction": "undefined",
+          "id": "it_tamper",
+          "instance": "TAMP",
+          "ip_signal": "GLOBAL",
+          "source": "TAMP",
+          "source_destination": [
+            "TAMP"
+          ],
+          "type": "interrupt"
         },
         {
           "direction": "output",
@@ -14539,6 +15090,7 @@
         "tim_break_inputs": true,
         "vddio": true
       },
+      "id": "SBS",
       "interconnect": [],
       "name": "SBS",
       "peripheralType": "sbs",
@@ -14568,6 +15120,7 @@
         "smartcard_sel": 0,
         "spi_slave": 0
       },
+      "id": "LPUART1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -14715,6 +15268,7 @@
         "smartcard_sel": 0,
         "spi_slave": 0
       },
+      "id": "UART4",
       "interconnect": [
         {
           "direction": "undefined",
@@ -14892,6 +15446,7 @@
         "smartcard_sel": 0,
         "spi_slave": 0
       },
+      "id": "UART5",
       "interconnect": [
         {
           "direction": "undefined",
@@ -15069,6 +15624,7 @@
         "smartcard_sel": 1,
         "spi_slave": 1
       },
+      "id": "USART1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -15314,6 +15870,7 @@
         "smartcard_sel": 1,
         "spi_slave": 1
       },
+      "id": "USART2",
       "interconnect": [
         {
           "direction": "undefined",
@@ -15559,6 +16116,7 @@
         "smartcard_sel": 1,
         "spi_slave": 1
       },
+      "id": "USART3",
       "interconnect": [
         {
           "direction": "undefined",
@@ -15801,6 +16359,7 @@
         "RX_FIFO_SIZE": 4,
         "TX_FIFO_SIZE": 4
       },
+      "id": "SPI1",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16023,6 +16582,7 @@
         "RX_FIFO_SIZE": 4,
         "TX_FIFO_SIZE": 4
       },
+      "id": "SPI2",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16245,6 +16805,7 @@
         "RX_FIFO_SIZE": 4,
         "TX_FIFO_SIZE": 4
       },
+      "id": "SPI3",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16460,6 +17021,7 @@
       "features": {
         "hw_chaining": 2
       },
+      "id": "AES",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16514,6 +17076,7 @@
         "drd_gen": 1,
         "num_eps": 8
       },
+      "id": "USB",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16584,9 +17147,10 @@
       "digitalName": "c7amba_wdgls",
       "entityType": "peripheral",
       "features": {
-        "prescaler_default": "\"0000\"",
+        "prescaler_default": "4'h0",
         "window": 1
       },
+      "id": "IWDG",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16618,6 +17182,7 @@
       "features": {
         "prediv": 4096
       },
+      "id": "WWDG",
       "interconnect": [
         {
           "direction": "undefined",
@@ -16663,6 +17228,7 @@
         "wkup_polarity": true,
         "wkup_pull": true
       },
+      "id": "PWR",
       "interconnect": [],
       "name": "PWR",
       "peripheralType": "pwr",
@@ -16675,10 +17241,6 @@
         {
           "id": "CSTOP",
           "name": "PWR_CSTOP"
-        },
-        {
-          "id": "PVD_IN",
-          "name": "PWR_PVD_IN"
         },
         {
           "id": "WKUP1",
@@ -16782,6 +17344,7 @@
           }
         }
       },
+      "id": "RCC",
       "interconnect": [],
       "name": "RCC",
       "peripheralType": "rcc",
@@ -16822,6 +17385,6 @@
       ]
     }
   ],
-  "schema_version": "1.6.0",
-  "version": "7.1.0"
+  "schema_version": "1.12.0",
+  "version": "11.5.0"
 }

@@ -18,7 +18,7 @@ Copyright (c) 2026 STMicroelectronics.
 -->
 <device xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" schemaVersion="1.1" xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
   <name>STM32C591</name>
-  <version>2.1.0</version>
+  <version>2.2.0</version>
   <description>STM32C591</description>
   <cpu>
     <name>CM33</name>
@@ -6862,7 +6862,7 @@ Copyright (c) 2026 STMicroelectronics.
       </registers>
     </peripheral>
     <peripheral>
-      <name>ETH</name>
+      <name>ETH1</name>
       <description>ETH register block</description>
       <groupName>ETH</groupName>
       <baseAddress>0x40028000</baseAddress>
@@ -6871,6 +6871,16 @@ Copyright (c) 2026 STMicroelectronics.
         <size>0x11F0</size>
         <usage>registers</usage>
       </addressBlock>
+      <interrupt>
+        <name>ETH1</name>
+        <description>Ethernet interrupt</description>
+        <value>94</value>
+      </interrupt>
+      <interrupt>
+        <name>ETH1_WKUP</name>
+        <description>Ethernet wakeup interrupt through EXTI line</description>
+        <value>95</value>
+      </interrupt>
       <registers>
         <register>
           <name>ETH_MACCR</name>
@@ -80894,7 +80904,7 @@ Copyright (c) 2026 STMicroelectronics.
       </registers>
     </peripheral>
     <peripheral>
-      <name>LPUART</name>
+      <name>LPUART1</name>
       <description>LPUART address block description</description>
       <groupName>LPUART</groupName>
       <baseAddress>0x44002400</baseAddress>
@@ -111430,6 +111440,24 @@ Copyright (c) 2026 STMicroelectronics.
           </fields>
         </register>
       </registers>
+    </peripheral>
+    <peripheral derivedFrom="TIM2">
+      <name>TIM3</name>
+      <baseAddress>0x40000400</baseAddress>
+      <interrupt>
+        <name>TIM3</name>
+        <description>TIM3 global interrupt</description>
+        <value>89</value>
+      </interrupt>
+    </peripheral>
+    <peripheral derivedFrom="TIM2">
+      <name>TIM4</name>
+      <baseAddress>0x40000800</baseAddress>
+      <interrupt>
+        <name>TIM4</name>
+        <description>TIM4 global interrupt</description>
+        <value>90</value>
+      </interrupt>
     </peripheral>
     <peripheral>
       <name>TIM5</name>

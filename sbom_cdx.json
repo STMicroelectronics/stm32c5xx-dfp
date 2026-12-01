@@ -1,15 +1,15 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.5",
-    "serialNumber": "urn:uuid:321e14a2-037a-4140-8c32-a8e2ca5d65ef",
+    "serialNumber": "urn:uuid:98788d50-bbd0-440b-9e32-3835eaa4963b",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-06-09T16:10:44Z",
+        "timestamp": "2026-11-20T16:28:51Z",
         "tools": [
             {
                 "vendor": "Black Duck",
                 "name": "Hub",
-                "version": "2026.1.1"
+                "version": "2026.7.0"
             },
             {
                 "vendor": "CycloneDX",
@@ -24,9 +24,9 @@
         ],
         "component": {
             "type": "application",
-            "bom-ref": "33dbb202-b54a-474e-b472-3ad1edc94e96",
+            "bom-ref": "ed684b31-18ba-4524-bee0-0ce3072ed47c",
             "name": "stm32c5xx_DFP",
-            "version": "v2.1.0",
+            "version": "2.2.0",
             "licenses": [
                 {
                     "license": {
@@ -44,18 +44,21 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "33dbb202-b54a-474e-b472-3ad1edc94e96"
+                    "value": "ed684b31-18ba-4524-bee0-0ce3072ed47c"
                 }
             ]
+        },
+        "supplier": {
+            "name": "STMicroelectronics NV"
         }
     },
     "components": [
         {
             "type": "library",
-            "bom-ref": "33dbb202-b54a-474e-b472-3ad1edc94e96---60dd9792-ef48-4a65-a333-ac2089fcf3f5",
+            "bom-ref": "ed684b31-18ba-4524-bee0-0ce3072ed47c---9328bf54-ee7e-46f2-bde5-4edbfaa55655",
             "author": "STMicroelectronics",
             "name": "stm32c5xx_DFP",
-            "version": "2.0.0",
+            "version": "2.2.0",
             "licenses": [
                 {
                     "license": {
@@ -73,44 +76,16 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "60dd9792-ef48-4a65-a333-ac2089fcf3f5"
-                }
-            ]
-        },
-        {
-            "type": "library",
-            "bom-ref": "33dbb202-b54a-474e-b472-3ad1edc94e96---789b8f59-3a84-44cf-a806-64a4c44258a5",
-            "author": "STMicroelectronics",
-            "name": "stm32c5xx_DFP",
-            "version": "2.1.0",
-            "licenses": [
-                {
-                    "license": {
-                        "id": "BSD-3-Clause"
-                    }
-                }
-            ],
-            "pedigree": {
-                "notes": "BSD 3-clause \"New\" or \"Revised\" License"
-            },
-            "properties": [
-                {
-                    "name": "BlackDuck-Component",
-                    "value": "65e76bf3-f098-4090-8379-9e15bf6069b8"
-                },
-                {
-                    "name": "BlackDuck-ComponentVersion",
-                    "value": "789b8f59-3a84-44cf-a806-64a4c44258a5"
+                    "value": "9328bf54-ee7e-46f2-bde5-4edbfaa55655"
                 }
             ]
         }
     ],
     "dependencies": [
         {
-            "ref": "33dbb202-b54a-474e-b472-3ad1edc94e96",
+            "ref": "ed684b31-18ba-4524-bee0-0ce3072ed47c",
             "dependsOn": [
-                "33dbb202-b54a-474e-b472-3ad1edc94e96---60dd9792-ef48-4a65-a333-ac2089fcf3f5",
-                "33dbb202-b54a-474e-b472-3ad1edc94e96---789b8f59-3a84-44cf-a806-64a4c44258a5"
+                "ed684b31-18ba-4524-bee0-0ce3072ed47c---9328bf54-ee7e-46f2-bde5-4edbfaa55655"
             ]
         }
     ]

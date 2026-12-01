@@ -118,7 +118,7 @@
     },
     {
       "name": "DMA",
-      "description": "Low-power direct memory access controller.",
+      "description": "Low-power direct memory access controller (LPDMA).",
       "docLink": {
         "RM": "RM0522 Rev 1",
         "Chapter": "14"

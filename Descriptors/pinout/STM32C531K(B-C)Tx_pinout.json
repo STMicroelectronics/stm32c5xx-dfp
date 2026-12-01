@@ -56,7 +56,7 @@
       "index": 1,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -229,7 +229,7 @@
       "index": 0,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -242,7 +242,7 @@
       "index": 15,
       "pin_type": "I/O",
       "io_structure": {
-        "type": "FT",
+        "type": "TT",
         "options": [
           "a"
         ]
@@ -1507,14 +1507,6 @@
       "name": "OPAMP1_VOUT",
       "instance": "OPAMP1",
       "die_pad": "PA6",
-      "function": {
-        "type": "analog"
-      }
-    },
-    {
-      "name": "PWR_PVD_IN",
-      "instance": "PWR",
-      "die_pad": "PB15",
       "function": {
         "type": "analog"
       }
@@ -2873,5 +2865,5 @@
       "position": "32"
     }
   ],
-  "version": "2.0.0"
+  "version": "3.1.0"
 }

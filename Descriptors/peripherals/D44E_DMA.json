@@ -935,6 +935,7 @@
       "dmaInstance": "LPDMA1",
       "event": "comp1_out",
       "instance": "COMP1",
+      "signal_id": "out",
       "type": "trigger"
     },
     {
@@ -1675,6 +1676,7 @@
       "dmaInstance": "LPDMA2",
       "event": "comp1_out",
       "instance": "COMP1",
+      "signal_id": "out",
       "type": "trigger"
     },
     {

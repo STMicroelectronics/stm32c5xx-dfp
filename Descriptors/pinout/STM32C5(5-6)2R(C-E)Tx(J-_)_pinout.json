@@ -2637,14 +2637,6 @@
       }
     },
     {
-      "name": "PWR_PVD_IN",
-      "instance": "PWR",
-      "die_pad": "PB15",
-      "function": {
-        "type": "analog"
-      }
-    },
-    {
       "name": "PWR_WKUP1",
       "instance": "PWR",
       "die_pad": "PA0",
@@ -5099,5 +5091,5 @@
       "position": "63"
     }
   ],
-  "version": "2.0.0"
+  "version": "3.0.0"
 }
