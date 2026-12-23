@@ -1778,7 +1778,7 @@ endif()
 
 # Include RTE_Components.h globally if needed
 if(CMSIS_Tcompiler STREQUAL "IAR")
-    target_compile_options(STMicroelectronics_stm32c5xx_dfp_2_2_0 INTERFACE "SHELL:--preinclude $<QUOTE>${CMAKE_CURRENT_LIST_DIR}/RTE_Components.h$<QUOTE>")
+    target_compile_options(STMicroelectronics_stm32c5xx_dfp_2_2_0 INTERFACE "$<$<COMPILE_LANGUAGE:C,CXX>:SHELL:--preinclude $<QUOTE>${CMAKE_CURRENT_LIST_DIR}/RTE_Components.h$<QUOTE>>")
 else()
     target_compile_options(STMicroelectronics_stm32c5xx_dfp_2_2_0 INTERFACE "SHELL:-include $<QUOTE>${CMAKE_CURRENT_LIST_DIR}/RTE_Components.h$<QUOTE>")
 endif()
